@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finds — Real Black Friday deals, checked tonight</title>
+<meta name="description" content="34 real Black Friday deals, each checked live on 28 Nov 2026, with the store, the price, the usual price, and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday &middot; 28 November 2026</p>
+    <h1><a href="#/">Friday Finds</a></h1>
+    <p class="tagline">Real Black Friday deals, checked by hand tonight. Every price was read live — no invented listings, no stale sales.</p>
+    <ul class="stats">
+      <li><strong>34</strong> deals</li>
+      <li><strong>12</strong> categories</li>
+      <li><strong>8</strong> stores</li>
+      <li><strong>20</strong> strong deals</li>
+    </ul>
+  </div>
+</header>
+<section class="controls" id="controls">
+  <div class="wrap">
+    <div class="row search-row">
+      <label class="search-label" for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try &ldquo;TV&rdquo;, &ldquo;LEGO&rdquo;, &ldquo;headphones&rdquo;&hellip;" autocomplete="off">
+    </div>
+    <div class="row chips" id="categories" role="group" aria-label="Category"></div>
+    <div class="row selects">
+      <label>Store
+        <select id="store">
+          <option value="All">All stores</option>
+        </select>
+      </label>
+      <label>At least
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off</option>
+          <option value="40">40% off</option>
+          <option value="50">50% off</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="score">Community score</option>
+          <option value="priceAsc">Lowest price</option>
+          <option value="priceDesc">Highest price</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap">
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this page was found and checked on 28 November 2026 between 6:12 and 6:40 PM UTC: first on the Slickdeals front page, then again on its own deal thread, where the sale price and the usual price both had to match. Each deal links to a search for that exact product at its store, and its detail page links to the source thread where the price was read.</p>
+  <p>The verdict on each deal is an honest read of the cut: <strong>Strong deal</strong> means 45% or more below the usual price, <strong>Good deal</strong> 25% to 44%, and <strong>Routine sale</strong> under 25% — a real cut, but an ordinary one. The reason line under each badge says what the verdict rests on, including the community score Slickdeals voters gave the deal.</p>
+  <p>Prices change fast on Black Friday. These were true when checked; if a store has moved since, the store's page is the price that counts. Friday Finds is an independent guide and is not affiliated with any store named here.</p>
+</footer>
+</body>
+</html>
