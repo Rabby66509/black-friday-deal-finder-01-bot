@@ -1,4 +1,10 @@
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Rabby66509/black-friday-deal-finder-01-bot/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Rabby66509/black-friday-deal-finder-01-bot/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 # Friday Finds — a Black Friday deal finder
+
+Built for make.fun's ["Build the best real Black Friday deal finder"](https://make.fun/bounty/black-friday-deal-finder-01) bounty.
 
 34 real Black Friday deals, each found and checked live on 28 November 2026
 between 6:12 and 6:40 PM UTC: first on the Slickdeals front page, then again
